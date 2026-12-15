@@ -1,0 +1,110 @@
+/* General settings */
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+html{scroll-behavior: smooth;}
+body{font-family: Arial, sans-serif;
+background-color: #f5f7fa;
+color: #263238;
+line-height: 1.7;}
+/* Navigation */
+header{background-color: #102a43;
+padding: 18px 8%;}
+.navbar{display: flex;
+justify-content: space-between;
+align-items: center;}
+.logo{color: white;
+font-size: 28px;
+font-weight: bold;
+text-decoration: none;}
+.navbar ul{display: flex;
+list-style: none;
+gap: 25px;}
+.navbar ul li a:hover{color: #f4b942;}
+/* Home section */
+.hero{display: flex;
+align-items: flex-start;
+justify-content: flex-start;
+flex-direction: row-reverse;
+padding: 80px 10%;
+gap: 50px;
+background-color: #eaf0f6;}
+.hero-text{max-width: 600px;}
+.welcome{color: #b8860b;
+font-weight: bold;
+letter-spacing: 2px;}
+.hero  h1{font-size: 42px;
+margin: 15px 0;
+color: #102a43;}
+.hero h1 span{color: #b8860b;}
+.hero h2{font-size: 20px;
+margin-bottom: 15px;}
+.hero-image  img{width: 600px;
+max-width: 100%;
+height: 400px;
+border-radius: 15px;
+border: 5px solid white
+box-shadow 0 8px 25px rgba(0,0,0,0.15);}
+/*Button */
+.btn{display: inline-block;
+background-color: #102a43;
+color: white;
+padding: 12px 25px;
+margin-top: 20px;
+text-decoration: none;
+border-radius: 5px;}
+.btn:hover{background-color: #b8860b;}
+/* General Section */
+.section{padding: 65px 10%;}
+.section h2{color: #102a43;
+font-size: 30px;
+margin-bottom: 3px solid #b8860b;
+display: inline-block;}
+.section p{margin-bottom: 15px;
+max-width: 900px;}
+/* Information cards */
+.info-card{background-color: white;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+max-width: 850px;}
+.info-card h3{color: #102a43;
+margin-bottom: 10px;}
+.info-card  h4{margin-bottom: 10px;}
+.info-card ul{padding-left: 25px;}
+/* Centre Contact Section */
+contact-section{padding: 60px 20px;
+text-align: center;
+background-color: #f4f7fb;}
+.contact-section h2{font-size: 32px;
+margin-bottom: 15px;
+color: #172554;}
+.contact-section p{color: #555;
+margin-bottom: 30px;}
+.contact-details{display: flex;
+justify-content: center;
+gap: 40px;
+flex-wrap: wrap;}
+.contact-item{background: white;
+padding: 25px;
+border-radius: 10px;
+min-width: 220px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.08);}
+/* Footer */
+footer{text-align: center;
+background-color: #102a43;
+color: white;
+padding: 25px;}
+/* Mobile responsiveness */
+  @media (max-width:  768px)
+  {.navbar{flex-direction: column;
+gap: 15px;}
+.navbar ul{flex-wrap: wrap;
+justify-content: center;
+gap: 12px;}
+.hero{flex-direction: row-reverse;
+text-align: center;
+padding: 45px 6%;}
+.hero h1{font-size: 32px;}
+.hero-image img{width: 600px;}
+.section{padding: 45px 7%;}}
